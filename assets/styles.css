@@ -10,3 +10,8 @@ header.hero h1 span{display:block}
 @media print{header.hero{min-height:0;padding:12px 0 20px}header.hero h1{font-size:32pt}.posted-inner{min-height:0;padding:12px 0}}
 
 button.button{border:0;cursor:pointer;font-family:inherit}button.button:disabled{opacity:.7;cursor:wait}#radar-status{text-align:center;margin:0 0 8px}
+
+/* Align the full-width posting strip's text with the main article column. */
+.posted-inner{width:100%;max-width:1120px;padding-inline:42px}
+@media(max-width:660px){.posted-inner{padding-inline:19px}}
+@media print{.posted-inner{max-width:none;padding-inline:12px}}
